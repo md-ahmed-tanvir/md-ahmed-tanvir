@@ -35,6 +35,10 @@
 <img height="45" src="https://img.shields.io/badge/📄%20Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader"/>
 </a>
 &nbsp;&nbsp;
+  <a href="https://md-tanvir-ahmed-portfolio.vercel.app/">
+<img height="45" src="https://img.shields.io/badge/🌐%20Portfolio-Website-1E90FF?style=for-the-badge&logo=githubpages"/>
+</a>
+&nbsp;&nbsp;
 <a href="https://tanvirahmeddev.netlify.app/#hero">
 <img height="45" src="https://img.shields.io/badge/🌐%20Portfolio-Website-1E90FF?style=for-the-badge&logo=githubpages"/>
 </a>
